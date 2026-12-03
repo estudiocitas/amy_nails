@@ -1,0 +1,35 @@
+{
+  "version": 2,
+  "actualizado": "",
+  "marca": {
+    "nombre": "Amy Nails",
+    "nombreCorto": "Amy",
+    "iniciales": "AN",
+    "instagram": "amy_nails9810",
+    "idiomas": ["es", "en", "pt"],
+    "idiomaInicial": "es",
+    "tema": "rosa",
+    "roles": { "es": "Manicura · Pedicura", "en": "Manicure · Pedicure", "pt": "Manicure · Pedicure" },
+    "frase": { "es": "Uñas cuidadas, diseños a tu estilo.", "en": "Cared-for nails, designs in your style.", "pt": "Unhas cuidadas, designs do seu jeito." }
+  },
+  "contacto": {
+    "whatsapp": "",
+    "lugar": { "es": "", "en": "", "pt": "" },
+    "pago": { "es": "", "en": "", "pt": "" },
+    "deposito": { "es": "", "en": "", "pt": "" }
+  },
+  "categorias": [
+    { "id": "manicura", "tipo": "manicura", "nombre": {}, "servicios": [] },
+    { "id": "pedicura", "tipo": "pedicura", "nombre": {}, "servicios": [] }
+  ],
+  "servicios": { "manicura": [], "entrenamiento": [] },
+  "fidelidad": { "activa": false, "meta": 10, "premio": {}, "regla": {} },
+  "tarjetas": {},
+  "horario": {
+    "dias": [1, 2, 3, 4, 5, 6],
+    "bloques": ["08-10", "10-12", "12-14", "14-16", "16-18", "18-20"]
+  },
+  "bloqueos": {},
+  "ocupados": {},
+  "entrenos": []
+}
