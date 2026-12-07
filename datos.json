@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-07T15:07:48.026Z",
+  "actualizado": "2026-12-07T15:10:40.479Z",
   "marca": {
     "nombre": "Amy Nails",
     "nombreCorto": "Amy",
@@ -25,19 +25,19 @@
     }
   },
   "contacto": {
-    "whatsapp": "+12397778272",
+    "whatsapp": "",
     "lugar": {
-      "es": "Lehigh acres. , Fort Mayers. , cape coral ,Naples ",
+      "es": "",
       "en": "",
       "pt": ""
     },
     "pago": {
-      "es": "Zelle . Cash .chashap",
+      "es": "",
       "en": "",
       "pt": ""
     },
     "deposito": {
-      "es": "10-20 ",
+      "es": "",
       "en": "",
       "pt": ""
     }
@@ -46,25 +46,226 @@
     {
       "id": "manicura",
       "tipo": "manicura",
-      "nombre": {},
-      "servicios": []
+      "nombre": {
+        "es": "Bulding gel ",
+        "en": "Bulding gel "
+      },
+      "servicios": [
+        {
+          "nombre": {
+            "es": "Bulging gel uñas naturales ",
+            "en": "",
+            "pt": ""
+          },
+          "precio": "45",
+          "duracion": "1h "
+        },
+        {
+          "nombre": {
+            "es": "Polygel uñas naturales ",
+            "en": "",
+            "pt": ""
+          },
+          "precio": "50",
+          "duracion": "1 hora "
+        },
+        {
+          "nombre": {
+            "es": "Polygel extensión ",
+            "en": "",
+            "pt": ""
+          },
+          "precio": "A partir de 55 ",
+          "duracion": "1:30"
+        },
+        {
+          "nombre": {
+            "es": "Apres ( gelx)",
+            "en": "",
+            "pt": ""
+          },
+          "precio": "A partir de 60",
+          "duracion": "1:30"
+        },
+        {
+          "nombre": {
+            "es": "Acrílico uñas naturales. ",
+            "en": "",
+            "pt": ""
+          },
+          "precio": "55",
+          "duracion": "1:30"
+        },
+        {
+          "nombre": {
+            "es": "Acrílico extensión ",
+            "en": "",
+            "pt": ""
+          },
+          "precio": " A partir de 60",
+          "duracion": "1:45"
+        },
+        {
+          "nombre": {
+            "es": "Pedicure en seco ",
+            "en": "",
+            "pt": ""
+          },
+          "precio": "45",
+          "duracion": "1h "
+        },
+        {
+          "nombre": {
+            "es": "Pedicura en agua. ",
+            "en": "",
+            "pt": ""
+          },
+          "precio": "50",
+          "duracion": "1h"
+        },
+        {
+          "nombre": {
+            "es": "Depilación de cejas ",
+            "en": "",
+            "pt": ""
+          },
+          "precio": "20",
+          "duracion": "15 minutos "
+        }
+      ]
     },
     {
       "id": "pedicura",
       "tipo": "pedicura",
-      "nombre": {},
-      "servicios": []
+      "nombre": {
+        "es": "Pedicure spa "
+      },
+      "servicios": [
+        {
+          "nombre": {
+            "es": "Pedicura en seco ",
+            "en": "",
+            "pt": ""
+          },
+          "precio": "45",
+          "duracion": "1 h "
+        },
+        {
+          "nombre": {
+            "es": "Pedicure en agua. ",
+            "en": "",
+            "pt": ""
+          },
+          "precio": "50",
+          "duracion": "1h"
+        },
+        {
+          "nombre": {
+            "es": "Pedicure spa ",
+            "en": "",
+            "pt": ""
+          },
+          "precio": "75",
+          "duracion": "1:30h"
+        }
+      ]
     }
   ],
   "servicios": {
-    "manicura": [],
+    "manicura": [
+      {
+        "nombre": {
+          "es": "Bulging gel uñas naturales ",
+          "en": "",
+          "pt": ""
+        },
+        "precio": "45",
+        "duracion": "1h "
+      },
+      {
+        "nombre": {
+          "es": "Polygel uñas naturales ",
+          "en": "",
+          "pt": ""
+        },
+        "precio": "50",
+        "duracion": "1 hora "
+      },
+      {
+        "nombre": {
+          "es": "Polygel extensión ",
+          "en": "",
+          "pt": ""
+        },
+        "precio": "A partir de 55 ",
+        "duracion": "1:30"
+      },
+      {
+        "nombre": {
+          "es": "Apres ( gelx)",
+          "en": "",
+          "pt": ""
+        },
+        "precio": "A partir de 60",
+        "duracion": "1:30"
+      },
+      {
+        "nombre": {
+          "es": "Acrílico uñas naturales. ",
+          "en": "",
+          "pt": ""
+        },
+        "precio": "55",
+        "duracion": "1:30"
+      },
+      {
+        "nombre": {
+          "es": "Acrílico extensión ",
+          "en": "",
+          "pt": ""
+        },
+        "precio": " A partir de 60",
+        "duracion": "1:45"
+      },
+      {
+        "nombre": {
+          "es": "Pedicure en seco ",
+          "en": "",
+          "pt": ""
+        },
+        "precio": "45",
+        "duracion": "1h "
+      },
+      {
+        "nombre": {
+          "es": "Pedicura en agua. ",
+          "en": "",
+          "pt": ""
+        },
+        "precio": "50",
+        "duracion": "1h"
+      },
+      {
+        "nombre": {
+          "es": "Depilación de cejas ",
+          "en": "",
+          "pt": ""
+        },
+        "precio": "20",
+        "duracion": "15 minutos "
+      }
+    ],
     "entrenamiento": []
   },
   "fidelidad": {
-    "activa": false,
-    "meta": 10,
-    "premio": {},
-    "regla": {}
+    "activa": true,
+    "meta": 6,
+    "premio": {
+      "es": "Manicure gel ( gratis o 50 off) "
+    },
+    "regla": {
+      "es": "Un sello por cada visita. "
+    }
   },
   "tarjetas": {},
   "horario": {
