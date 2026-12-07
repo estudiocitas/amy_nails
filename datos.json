@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-07T15:11:17.892Z",
+  "actualizado": "2026-12-07T16:57:18.339Z",
   "marca": {
     "nombre": "Amy Nails",
     "nombreCorto": "Amy",
@@ -25,19 +25,19 @@
     }
   },
   "contacto": {
-    "whatsapp": "",
+    "whatsapp": "+12397778272",
     "lugar": {
-      "es": "",
+      "es": "Lehigh acres. , Fort Mayers. , cape coral ,Naples ",
       "en": "",
       "pt": ""
     },
     "pago": {
-      "es": "",
+      "es": "Zelle . Cash .chashap",
       "en": "",
       "pt": ""
     },
     "deposito": {
-      "es": "",
+      "es": "10-20 ",
       "en": "",
       "pt": ""
     }
@@ -46,226 +46,25 @@
     {
       "id": "manicura",
       "tipo": "manicura",
-      "nombre": {
-        "es": "Bulding gel ",
-        "en": "Bulding gel "
-      },
-      "servicios": [
-        {
-          "nombre": {
-            "es": "Bulging gel uñas naturales ",
-            "en": "",
-            "pt": ""
-          },
-          "precio": "45",
-          "duracion": "1h "
-        },
-        {
-          "nombre": {
-            "es": "Polygel uñas naturales ",
-            "en": "",
-            "pt": ""
-          },
-          "precio": "50",
-          "duracion": "1 hora "
-        },
-        {
-          "nombre": {
-            "es": "Polygel extensión ",
-            "en": "",
-            "pt": ""
-          },
-          "precio": "A partir de 55 ",
-          "duracion": "1:30"
-        },
-        {
-          "nombre": {
-            "es": "Apres ( gelx)",
-            "en": "",
-            "pt": ""
-          },
-          "precio": "A partir de 60",
-          "duracion": "1:30"
-        },
-        {
-          "nombre": {
-            "es": "Acrílico uñas naturales. ",
-            "en": "",
-            "pt": ""
-          },
-          "precio": "55",
-          "duracion": "1:30"
-        },
-        {
-          "nombre": {
-            "es": "Acrílico extensión ",
-            "en": "",
-            "pt": ""
-          },
-          "precio": " A partir de 60",
-          "duracion": "1:45"
-        },
-        {
-          "nombre": {
-            "es": "Pedicure en seco ",
-            "en": "",
-            "pt": ""
-          },
-          "precio": "45",
-          "duracion": "1h "
-        },
-        {
-          "nombre": {
-            "es": "Pedicura en agua. ",
-            "en": "",
-            "pt": ""
-          },
-          "precio": "50",
-          "duracion": "1h"
-        },
-        {
-          "nombre": {
-            "es": "Depilación de cejas ",
-            "en": "",
-            "pt": ""
-          },
-          "precio": "20",
-          "duracion": "15 minutos "
-        }
-      ]
+      "nombre": {},
+      "servicios": []
     },
     {
       "id": "pedicura",
       "tipo": "pedicura",
-      "nombre": {
-        "es": "Pedicure spa "
-      },
-      "servicios": [
-        {
-          "nombre": {
-            "es": "Pedicura en seco ",
-            "en": "",
-            "pt": ""
-          },
-          "precio": "45",
-          "duracion": "1 h "
-        },
-        {
-          "nombre": {
-            "es": "Pedicure en agua. ",
-            "en": "",
-            "pt": ""
-          },
-          "precio": "50",
-          "duracion": "1h"
-        },
-        {
-          "nombre": {
-            "es": "Pedicure spa ",
-            "en": "",
-            "pt": ""
-          },
-          "precio": "75",
-          "duracion": "1:30h"
-        }
-      ]
+      "nombre": {},
+      "servicios": []
     }
   ],
   "servicios": {
-    "manicura": [
-      {
-        "nombre": {
-          "es": "Bulging gel uñas naturales ",
-          "en": "",
-          "pt": ""
-        },
-        "precio": "45",
-        "duracion": "1h "
-      },
-      {
-        "nombre": {
-          "es": "Polygel uñas naturales ",
-          "en": "",
-          "pt": ""
-        },
-        "precio": "50",
-        "duracion": "1 hora "
-      },
-      {
-        "nombre": {
-          "es": "Polygel extensión ",
-          "en": "",
-          "pt": ""
-        },
-        "precio": "A partir de 55 ",
-        "duracion": "1:30"
-      },
-      {
-        "nombre": {
-          "es": "Apres ( gelx)",
-          "en": "",
-          "pt": ""
-        },
-        "precio": "A partir de 60",
-        "duracion": "1:30"
-      },
-      {
-        "nombre": {
-          "es": "Acrílico uñas naturales. ",
-          "en": "",
-          "pt": ""
-        },
-        "precio": "55",
-        "duracion": "1:30"
-      },
-      {
-        "nombre": {
-          "es": "Acrílico extensión ",
-          "en": "",
-          "pt": ""
-        },
-        "precio": " A partir de 60",
-        "duracion": "1:45"
-      },
-      {
-        "nombre": {
-          "es": "Pedicure en seco ",
-          "en": "",
-          "pt": ""
-        },
-        "precio": "45",
-        "duracion": "1h "
-      },
-      {
-        "nombre": {
-          "es": "Pedicura en agua. ",
-          "en": "",
-          "pt": ""
-        },
-        "precio": "50",
-        "duracion": "1h"
-      },
-      {
-        "nombre": {
-          "es": "Depilación de cejas ",
-          "en": "",
-          "pt": ""
-        },
-        "precio": "20",
-        "duracion": "15 minutos "
-      }
-    ],
+    "manicura": [],
     "entrenamiento": []
   },
   "fidelidad": {
-    "activa": true,
-    "meta": 6,
-    "premio": {
-      "es": "Manicure gel ( gratis o 50 off) "
-    },
-    "regla": {
-      "es": "Un sello por cada visita. "
-    }
+    "activa": false,
+    "meta": 10,
+    "premio": {},
+    "regla": {}
   },
   "tarjetas": {},
   "horario": {
@@ -281,12 +80,227 @@
       "08-10",
       "10-12",
       "12-14",
-      "14-16",
       "16-18",
       "18-20"
     ]
   },
   "bloqueos": {},
-  "ocupados": {},
-  "entrenos": []
+  "ocupados": {
+    "2026-12-09": [
+      "12-14"
+    ],
+    "2026-12-17": [
+      "16-18",
+      "18-20"
+    ]
+  },
+  "entrenos": [
+    {
+      "id": "full",
+      "nombre": {
+        "es": "Full body",
+        "en": "Full body",
+        "pt": "Full body"
+      },
+      "dias": [
+        1,
+        4
+      ],
+      "ejercicios": [
+        {
+          "id": "sentadilla",
+          "series": 4,
+          "reps": 8,
+          "tipo": "reps",
+          "lado": false
+        },
+        {
+          "id": "peso-muerto",
+          "series": 3,
+          "reps": 10,
+          "tipo": "reps",
+          "lado": false
+        },
+        {
+          "id": "press-banca",
+          "series": 3,
+          "reps": 10,
+          "tipo": "reps",
+          "lado": false
+        },
+        {
+          "id": "remo",
+          "series": 3,
+          "reps": 12,
+          "tipo": "reps",
+          "lado": true
+        },
+        {
+          "id": "plancha",
+          "series": 3,
+          "reps": 40,
+          "tipo": "seg",
+          "lado": false
+        }
+      ]
+    },
+    {
+      "id": "pierna",
+      "nombre": {
+        "es": "Pierna y glúteo",
+        "en": "Legs & glutes",
+        "pt": "Perna e glúteo"
+      },
+      "dias": [
+        2
+      ],
+      "ejercicios": [
+        {
+          "id": "hip-thrust",
+          "series": 4,
+          "reps": 10,
+          "tipo": "reps",
+          "lado": false
+        },
+        {
+          "id": "sentadilla-bulgara",
+          "series": 3,
+          "reps": 10,
+          "tipo": "reps",
+          "lado": true
+        },
+        {
+          "id": "prensa",
+          "series": 3,
+          "reps": 12,
+          "tipo": "reps",
+          "lado": false
+        },
+        {
+          "id": "curl-femoral",
+          "series": 3,
+          "reps": 12,
+          "tipo": "reps",
+          "lado": false
+        },
+        {
+          "id": "abduccion-cadera",
+          "series": 3,
+          "reps": 15,
+          "tipo": "reps",
+          "lado": false
+        },
+        {
+          "id": "gemelos",
+          "series": 3,
+          "reps": 15,
+          "tipo": "reps",
+          "lado": false
+        }
+      ]
+    },
+    {
+      "id": "superior",
+      "nombre": {
+        "es": "Tren superior",
+        "en": "Upper body",
+        "pt": "Membros superiores"
+      },
+      "dias": [
+        3
+      ],
+      "ejercicios": [
+        {
+          "id": "press-militar",
+          "series": 3,
+          "reps": 10,
+          "tipo": "reps",
+          "lado": false
+        },
+        {
+          "id": "jalon-pecho",
+          "series": 3,
+          "reps": 12,
+          "tipo": "reps",
+          "lado": false
+        },
+        {
+          "id": "flexiones",
+          "series": 3,
+          "reps": 10,
+          "tipo": "reps",
+          "lado": false
+        },
+        {
+          "id": "elevaciones-laterales",
+          "series": 3,
+          "reps": 15,
+          "tipo": "reps",
+          "lado": false
+        },
+        {
+          "id": "curl-biceps",
+          "series": 3,
+          "reps": 12,
+          "tipo": "reps",
+          "lado": false
+        },
+        {
+          "id": "extension-triceps",
+          "series": 3,
+          "reps": 12,
+          "tipo": "reps",
+          "lado": false
+        }
+      ]
+    },
+    {
+      "id": "core",
+      "nombre": {
+        "es": "Core y cardio",
+        "en": "Core & cardio",
+        "pt": "Core e cardio"
+      },
+      "dias": [
+        5
+      ],
+      "ejercicios": [
+        {
+          "id": "escaladores",
+          "series": 3,
+          "reps": 30,
+          "tipo": "seg",
+          "lado": false
+        },
+        {
+          "id": "plancha-lateral",
+          "series": 3,
+          "reps": 30,
+          "tipo": "seg",
+          "lado": true
+        },
+        {
+          "id": "bicho-muerto",
+          "series": 3,
+          "reps": 10,
+          "tipo": "reps",
+          "lado": true
+        },
+        {
+          "id": "burpees",
+          "series": 3,
+          "reps": 10,
+          "tipo": "reps",
+          "lado": false
+        },
+        {
+          "id": "saltos-tijera",
+          "series": 3,
+          "reps": 40,
+          "tipo": "seg",
+          "lado": false
+        }
+      ]
+    }
+  ]
 }
